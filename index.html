@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Student Merit List Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Student Merit List Generator</h1>
+
+        <div class="upload-area" id="uploadArea">
+            <p>Drag & Drop Excel file here or click to browse</p>
+            <input type="file" id="fileInput" accept=".xlsx,.xls,.csv">
+        </div>
+
+        <div class="buttons">
+            <button onclick="generateMeritList('ALL')">Generate Overall Merit List</button>
+            <button onclick="generateMeritList('HU')">Generate HU List</button>
+            <button onclick="generateMeritList('OTHU')">Generate OTHU List</button>
+            <button onclick="generateMeritList('ALL INDIA (OTHU)')">Generate ALL INDIA (OTHU) List</button>
+        </div>
+
+        <div id="output"></div>
+        <button id="downloadBtn" style="display:none;">Download CSV</button>
+    </div>
+
+    <footer class="fixed">
+        © 2025 Mahi Lavand | Student Merit List System
+    </footer>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
